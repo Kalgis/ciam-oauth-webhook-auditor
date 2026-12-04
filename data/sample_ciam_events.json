@@ -1,0 +1,54 @@
+{
+  "tokens": [
+    {
+      "label": "valid_oidc_token",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmV4YW1wbGUuY29tIiwic3ViIjoidXNyLTkwMSIsImF1ZCI6InZpc3VhbGZhYnJpcS1wb3J0YWwiLCJpYXQiOjE3NjcyMjU2MDAsImV4cCI6MTkyNDkwNTYwMH0.demo_sig_1"
+    },
+    {
+      "label": "expired_incomplete_token",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmV4YW1wbGUuY29tIiwic3ViIjoidXNyLTQwNCIsImlhdCI6MTcwNDA2NzIwMCwiZXhwIjoxNzA0MTUzNjAwfQ.demo_sig_2"
+    }
+  ],
+  "webhook": {
+    "raw_payload": "{\"event\":\"account.updated\",\"uid\":\"usr-901\",\"market\":\"DE\"}",
+    "secret": "demo-webhook-secret-2026",
+    "signature_hex": "a5b2c3b7597b293f15b63a69cc2d1209c4ad54536569b6c2a3233efadc86dd91"
+  },
+  "consents": [
+    {
+      "uid": "usr-901",
+      "tos_accepted": true,
+      "consent_version": "v2.1",
+      "marketing_opt_in": true,
+      "updated_at": "2026-12-01T10:00:00Z"
+    },
+    {
+      "uid": "usr-902",
+      "tos_accepted": true,
+      "consent_version": "v2.1",
+      "marketing_opt_in": false,
+      "updated_at": "2026-12-01T11:15:00Z"
+    },
+    {
+      "uid": "usr-903",
+      "tos_accepted": true,
+      "consent_version": "v2.1",
+      "marketing_opt_in": true,
+      "updated_at": "2026-12-02T09:30:00Z"
+    },
+    {
+      "uid": "usr-904",
+      "tos_accepted": false,
+      "consent_version": "v1.0",
+      "marketing_opt_in": false,
+      "updated_at": "2025-05-10T08:00:00Z"
+    },
+    {
+      "uid": "usr-905",
+      "tos_accepted": true,
+      "consent_version": "v2.1",
+      "marketing_opt_in": true,
+      "updated_at": ""
+    }
+  ]
+}
